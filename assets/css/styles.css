@@ -94,6 +94,7 @@ section.sand{background:var(--sand);border-top:1px solid var(--line);border-bott
 /* ---------- 6. HERO ---------- */
 .hero{background:linear-gradient(180deg,var(--sand),var(--cream));border-bottom:1px solid var(--line)}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 24px}
+.hero.hero-align-top > .wrap{align-items:start}
 .hero h1{margin-bottom:10px}
 .hero .sub{font-family:var(--font-head);font-size:clamp(18px,2.4vw,23px);color:var(--green-dark);margin-bottom:18px;font-weight:500}
 .hero p{color:var(--soft);max-width:56ch}
